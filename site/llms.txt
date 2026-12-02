@@ -7,7 +7,7 @@
 - Location: Himachal Pradesh, India
 - Contact: +91 98164 83799 (phone and WhatsApp), anmolrattan852@gmail.com
 - Website: https://anmolrattan.netlify.app/
-- Lead Finder: a multi-agent system that finds, qualifies and verifies high-intent prospects from public data. In use for a year, with 850+ leads converted into clients (proof available on request).
+- Lead Finder: a multi-agent system that finds, qualifies and verifies high-intent prospects from public data. In use for a year, with 850+ leads found from public sources.
 - Marketing agents: strategist, research, analysis, writer and fact-check agents, with human approval before publishing.
 
 ## Services and starting prices
